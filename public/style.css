@@ -1,0 +1,16 @@
+body { font-family: Arial; text-align: center; background: #fff5f5; }
+h1 { color: #d6336c; }
+h2 { color: #555; margin-top: 40px; }
+.prodotto { background: white; border-radius: 15px; padding: 20px; margin: 15px; display: inline-block; width: 250px; box-shadow: 0 2px 10px #ddd; vertical-align: top; }
+.prezzo { font-weight: bold; font-size: 20px; color: #d6336c; }
+button { background: #d6336c; color: white; border: none; padding: 10px 20px; border-radius: 20px; cursor: pointer; }
+.non-disponibile { opacity: 0.6; }
+.non-disponibile button { background: grey; cursor: not-allowed; }
+#carrello { background: white; border: 2px solid #d6336c; border-radius: 15px; padding: 15px; margin: 20px auto; width: 90%; max-width: 600px; }
+#lista-carrello { text-align: left; }
+#svuota { background: grey; margin-top: 10px; }
+#filtri { background: white; border-radius: 15px; padding: 15px; margin: 20px auto; width: 90%; max-width: 600px; }
+#cerca { padding: 10px; width: 70%; border-radius: 20px; border: 1px solid #ccc; font-size: 16px; }
+#categoria { padding: 10px; border-radius: 20px; border: 1px solid #ccc; font-size: 16px; margin-top: 10px; }
+#conteggio { font-weight: bold; color: #d6336c; margin-top: 10px; }
+#nessun-risultato { display: none; background: white; border-radius: 15px; padding: 20px; margin: 20px auto; width: 90%; max-width: 600px; }

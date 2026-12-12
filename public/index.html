@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Ordina Studio</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+<h1>Ordina Studio: materiali per la tua postazione</h1>
+<p>Negozio fittizio - checkout simulato</p>
+<p>Dodici prodotti dimostrativi per esercitare catalogo, carrello e ordini. Nessun articolo è realmente in vendita</p>
+<p>E-commerce didattico Fenice. Prodotti, prezzi, contatti e costi sono fittizi</p>
+</header>
+
+<main>
+<section id="filtri">
+<h2>🔍 Cerca e filtra</h2>
+<label for="cerca">Cerca</label>
+<input type="text" id="cerca" placeholder="Cerca un prodotto... es. penna">
+<br>
+<label for="categoria">Categoria</label>
+<select id="categoria">
+<option value="tutte">Tutte le categorie</option>
+<option value="Carta">Carta</option>
+<option value="Scrittura">Scrittura</option>
+<option value="Organizzazione">Organizzazione</option>
+<option value="Accessori">Accessori</option>
+</select>
+<p id="conteggio"></p>
+<p id="stato-catalogo">Caricamento catalogo...</p>
+</section>
+<section id="catalogo">
+<h2>Catalogo</h2>
+<div id="lista-prodotti"></div>
+<div id="nessun-risultato" style="display:none">
+<h3>Nessun prodotto trovato</h3>
+<p>Prova a cercare un'altra parola o scegli "Tutte le categorie"</p>
+</div>
+</section>
+<section id="carrello">
+<h2>🛒 Carrello</h2>
+<div id="lista-carrello">Il carrello è vuoto. Scegli un prodotto disponibile dal catalogo</div>
+<p><b>Subtotale prodotti: € <span id="subtotale">0.00</span></b></p>
+<p>Spesa di spedizione simulata: € <span id="spedizione">0.00</span></p>
+<p><small>Spesa di spedizione simulata: 5,00 € sotto 50,00 € di prodotti; zero da 50,00 € in poi. Nessuna spedizione reale</small></p>
+<p><b>Totale: € <span id="totale">0.00</span></b></p>
+<button id="svuota" type="button">Svuota carrello</button>
+</section>
+<h2>📦 Checkout</h2>
+<p>Usa solo nome ed email inventati. Non inserire dati di pagamento</p>
+<p>Checkout simulato: nessun pagamento, nessun acquisto, nessuna spedizione reale</p>
+<label for="nome">Nome</label><br>
+<input type="text" id="nome" placeholder="Es. Nora Demo"><br><br>
+<label for="email">Email</label><br>
+<input type="email" id="email" placeholder="Es. nora.demo@example.test"><br><br>
+<label><input type="checkbox" id="consenso_demo"> Ho capito che è una demo, nessun pagamento reale</label>
+<br><br>
+<p>Prodotti: € <span id="riep-prodotti">0.00</span></p>
+<p>Spedizione: € <span id="riep-spedizione">0.00</span></p>
+<p><b>Totale finale: € <span id="riep-totale">0.00</span></b></p>
+<p><small>Spesa di spedizione simulata: 5,00 € sotto 50,00 € di prodotti; zero da 50,00 € in poi. Nessuna spedizione reale</small></p>
+<button id="ordina" type="button" disabled>Conferma ordine demo</button>
+<p id="messaggio-ordine"></p>
+</
